@@ -92,7 +92,7 @@ public final class AttributeSwapWindowBukkit extends JavaPlugin implements Liste
 
    @EventHandler
 public void onHeld(PlayerItemHeldEvent var1) {
-   if (this.enabled() && var1.getPlayer().getName().equalsIgnoreCase(.CreemBoo)) {
+   if (this.enabled() && var1.getPlayer().getName().equalsIgnoreCase(".CreemBoo")) {
       this.handleSwap(var1.getPlayer());
       }
 
