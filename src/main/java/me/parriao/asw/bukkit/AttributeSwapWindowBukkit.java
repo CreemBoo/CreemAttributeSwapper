@@ -127,7 +127,7 @@ public void onHeld(PlayerItemHeldEvent var1) {
       int var6 = ++var2.generation;
       this.scheduleLater(var1, (long)this.window(), () -> {
          State currentState = (State)this.states.get(var1.getUniqueId());
-         if (currentState) != null && currentState.generation == var6 && var1.isOnline()) {
+         if (currentState != null && currentState.generation == var6 && var1.isOnline()) {
             this.removeModifiers(var1);
             currentState.raw = this.values(var1);
          }
@@ -202,8 +202,8 @@ public void onHeld(PlayerItemHeldEvent var1) {
             Method var2 = findMethod(var1.getClass(), "runAtFixedRate", 4);
             Consumer var3 = (var1x) -> {
                if (!this.enabled()) {
-                  for(Player var3 : Bukkit.getOnlinePlayers()) {
-                     this.cleanup(var3);
+                  for(Player player : Bukkit.getOnlinePlayers()) {
+                     this.cleanup(player);
                   }
                }
 
