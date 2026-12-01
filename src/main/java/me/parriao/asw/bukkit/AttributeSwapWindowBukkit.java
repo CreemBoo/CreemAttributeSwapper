@@ -291,7 +291,7 @@ public void onHeld(PlayerItemHeldEvent var1) {
                }
 
                return var6.getInt(var4);
-            }
+            } catch (NoSuchFieldException ignored) {}
          }
       } catch (Throwable var8) {
       }
