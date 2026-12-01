@@ -126,10 +126,10 @@ public void onHeld(PlayerItemHeldEvent var1) {
       var2.raw = var5;
       int var6 = ++var2.generation;
       this.scheduleLater(var1, (long)this.window(), () -> {
-         State var3 = (State)this.states.get(var1.getUniqueId());
-         if (var3 != null && var3.generation == var6 && var1.isOnline()) {
+         State currentState = (State)this.states.get(var1.getUniqueId());
+         if (currentState) != null && currentState.generation == var6 && var1.isOnline()) {
             this.removeModifiers(var1);
-            var3.raw = this.values(var1);
+            currentState.raw = this.values(var1);
          }
 
       });
